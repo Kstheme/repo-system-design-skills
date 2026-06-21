@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Design Coach"
+  short_description: "Coach system design learning."
+  default_prompt: "Use $repo-design-coach to quiz me and build a study plan for this repository."

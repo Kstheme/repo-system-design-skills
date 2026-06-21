@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Flow Tracer"
+  short_description: "Trace important code flows."
+  default_prompt: "Use $repo-flow-tracer to trace this feature from entrypoint to storage and response."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Design Optimizer"
+  short_description: "Plan architecture improvements safely."
+  default_prompt: "Use $repo-design-optimizer to find and prototype system design improvements."

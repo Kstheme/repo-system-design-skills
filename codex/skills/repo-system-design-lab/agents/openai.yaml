@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo System Design Lab"
+  short_description: "Run a full repo architecture curriculum."
+  default_prompt: "Use $repo-system-design-lab to learn this repository system design step by step."

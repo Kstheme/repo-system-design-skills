@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Architecture Mapper"
+  short_description: "Map repo architecture from source."
+  default_prompt: "Use $repo-architecture-mapper to build a source-backed architecture map."
